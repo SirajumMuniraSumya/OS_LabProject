@@ -1,0 +1,22 @@
+================================
+       FOODBRIDGE REPORT
+================================
+
+Total Donations:
+2
+
+Total Requests:
+1
+
+Total Deliveries:
+1
+
+Donation Details:
+D000 Rice 6 Available
+D001 Bread 5 Available
+
+Request Details:
+R001|ABC|D000|4|Approved
+
+Delivery Details:
+DL001|R001|Mimi|Assigned

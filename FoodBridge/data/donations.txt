@@ -1,0 +1,2 @@
+D000|AdminAna|Rice|6|Available|2026-12-05|2026-12-14
+D001|AdminAna|Bread|5|Available|2026-12-05|2026-12-12

@@ -1,0 +1,4 @@
+admin|System Administrator|01700000000|admin123|Admin
+AdminAna|Ana|01726567819|123|Donor
+ABC|ABC|0175435678|12|NGO
+Mimi|Mimi|01234556789|1234|Volunteer
